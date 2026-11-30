@@ -1,6 +1,6 @@
 {
-  "versione": "1.2.5",
+  "versione": "1.4.0",
   "data": "2026-11-30",
-  "novita": "nuove pagine Salute (temperature di scheda video e dischi, stato dei dischi) e Test (velocità di dischi e RAM, controllo della memoria).",
+  "novita": "luci di tutte le marche (Illuminazione dinamica di Windows 11 e OpenRGB), arcobaleno, colori per zona e sequenze; nuove pagine Spazio, Manutenzione, Sicurezza con Cassaforte, Chiedi all'IA ed Emergenza.",
   "pagina": "https://yolabs.eu/yopccontrol"
 }
