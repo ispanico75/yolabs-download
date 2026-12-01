@@ -1,6 +1,6 @@
 {
-  "versione": "1.4.0",
-  "data": "2026-11-30",
-  "novita": "luci di tutte le marche (Illuminazione dinamica di Windows 11 e OpenRGB), arcobaleno, colori per zona e sequenze; nuove pagine Spazio, Manutenzione, Sicurezza con Cassaforte, Chiedi all'IA ed Emergenza.",
+  "versione": "1.4.1",
+  "data": "2026-12-01",
+  "novita": "luci anche per schede madri MSI, Gigabyte e ASRock, Logitech G, Razer e SteelSeries; arcobaleno sulla tastiera MSI; avviso dei programmi delle luci in conflitto; pagina Spazio con la data delle partite Steam e il disco di ogni programma.",
   "pagina": "https://yolabs.eu/yopccontrol"
 }
