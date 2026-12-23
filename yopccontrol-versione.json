@@ -1,6 +1,6 @@
 {
-  "versione": "1.4.1",
-  "data": "2026-12-01",
-  "novita": "luci anche per schede madri MSI, Gigabyte e ASRock, Logitech G, Razer e SteelSeries; arcobaleno sulla tastiera MSI; avviso dei programmi delle luci in conflitto; pagina Spazio con la data delle partite Steam e il disco di ogni programma.",
+  "versione": "1.5.0",
+  "data": "2026-12-23",
+  "novita": "il programma ora parla italiano, inglese e spagnolo e sceglie da solo la lingua di Windows; menu laterale più compatto; luci anche in secondo piano con l'Illuminazione dinamica di Windows 11. / Now in English, Italian and Spanish.",
   "pagina": "https://yolabs.eu/yopccontrol"
 }
